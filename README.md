@@ -1,118 +1,128 @@
-# Hi, I'm Akshaya Kondamwar 👋
+<h1 align="center">Hi 👋, I'm Akshaya Kondamwar</h1>
+<h3 align="center">AI/ML Engineer | Full Stack Developer | Data-Driven Systems Builder</h3>
 
-![AI/ML](https://img.shields.io/badge/AI%2FML-Engineer-blueviolet)
-![Full Stack](https://img.shields.io/badge/Full--Stack-Developer-0A66C2)
-![CGPA](https://img.shields.io/badge/CGPA-9.14-green)
-![Python](https://img.shields.io/badge/Python-Expert-3776AB?logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-Advanced-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-Professional-3178C6?logo=typescript&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=node.js&logoColor=white)
-![HackerRank](https://img.shields.io/badge/HackerRank-Python%20Gold-2EC866?logo=hackerrank&logoColor=white)
+<p align="center">
+  <a href="https://www.linkedin.com/in/akshaya-kondamwar18"><img src="https://img.shields.io/badge/LinkedIn-AkshayaKondamwar-blue?style=flat-square&logo=linkedin"></a>
+  <a href="https://github.com/Akshaya-reddy18"><img src="https://img.shields.io/badge/GitHub-Akshaya--reddy18-black?style=flat-square&logo=github"></a>
+  <a href="mailto:kondamwarakshaya1810@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail"></a>
+  <a href="https://www.hackerrank.com/"><img src="https://img.shields.io/badge/HackerRank-Python_Gold-green?style=flat-square&logo=hackerrank"></a>
+</p>
 
 ---
 
-## 🚀 About Me
+## 👩‍💻 About Me
 
-🎓 B.Tech CSE (AI & ML) | CGPA: 9.14  
-💡 AI/ML Engineer & Full Stack Developer  
-🔍 Focused on building scalable AI-driven systems with measurable impact  
+I'm a **B.Tech CSE (AI & ML) undergraduate (CGPA: 9.14)** passionate about building **AI-powered systems and scalable full-stack applications**.
 
-I specialize in designing, training, and deploying machine learning models while also building production-ready full-stack applications.  
-I enjoy solving real-world problems using data, optimization, and intelligent system design.
+I focus on designing solutions that are:
+- 📊 Data-driven  
+- ⚙️ Performance-optimized  
+- 🚀 Production-ready  
+
+I enjoy combining **machine learning intelligence** with **clean backend architecture and modern frontend systems**.
 
 ---
 
-## 🧠 Featured Projects
+## 🚀 Current Focus
 
-### 🩸 PulseConnect – Multi-Agent AI Healthcare System
-- Engineered an intelligent blood demand forecasting system  
+- Building scalable **AI systems with measurable impact**
+- Improving backend performance using **Node.js, Express & MongoDB**
+- Deploying ML models using **Streamlit & full-stack integrations**
+- Writing clean, modular, and maintainable code
+- Strengthening system design fundamentals
+
+---
+
+## 🧠 Key Projects
+
+### 🔹 PulseConnect – Multi-Agent AI Healthcare System
+- Designed intelligent blood demand forecasting model  
 - Reduced emergency response time by ~40%  
-- Implemented hospital ranking & real-time navigation logic  
-- Designed AI agents for predictive healthcare coordination  
-
-Tech: Python, ML Models, System Design, React, TypeScript
+- Implemented smart hospital ranking & navigation logic  
+- Built predictive coordination system for healthcare support  
 
 ---
 
-### ✈️ Airfare Price Prediction (AI Internship Project)
+### 🔹 Airfare Price Prediction (AI Internship Project)
 - Built XGBoost regression model  
 - Achieved **98.76% R² Score**  
-- 89.21% overall prediction accuracy  
+- 89.21% prediction accuracy  
 - 84% predictions within 20% error margin  
 - Applied feature engineering & cross-validation  
 
-Tech: Python, XGBoost, pandas, scikit-learn
-
 ---
 
-### 🧬 Multi-Disease Prediction System
-- Developed ML models for 5 diseases using SVM  
+### 🔹 Multi-Disease Prediction System
+- Built ML models for 5 diseases using SVM  
 - Processed 5000+ medical records  
-- Deployed using Streamlit  
+- Deployed via Streamlit dashboard  
 - Achieved average 85% accuracy  
 
-Tech: Python, SVM, Streamlit, scikit-learn
+---
+
+### 🔹 StartupConnect – Full Stack Platform
+- Gig-based student–startup collaboration platform  
+- Built using React, TypeScript & Supabase  
+- Implemented authentication, dashboards & skill-matching  
 
 ---
 
-### 💼 StartupConnect – Full Stack Platform
-- Built gig-based student–startup collaboration platform  
-- Authentication, dashboards, skill-matching system  
-- Responsive UI with TypeScript & Tailwind  
+## 🛠️ Tech Stack
 
-Tech: React, TypeScript, Supabase, MongoDB
+### 💻 Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts" />
+</p>
 
----
-
-## 🛠 Technical Stack
-
-### 🧠 AI / ML
-- Python
-- scikit-learn
+### 🤖 AI / ML & Data
+- Scikit-learn
 - XGBoost
-- pandas
+- Pandas
 - NumPy
-- Model Evaluation & Cross Validation
+- Model Evaluation & Cross-Validation
 
-### 🌐 Full Stack
-- React
-- TypeScript
-- Node.js
-- Express
-- MongoDB
-- Supabase
-- Firebase
+### 🌐 Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,streamlit" />
+</p>
 
-### ⚙ Core CS
-- Data Structures & Algorithms
-- DBMS
-- OOP
-- Operating Systems
-- Computer Networks
+### ⚙️ Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,firebase,supabase,vscode" />
+</p>
+
+---
+
+## 🏆 Experience
+
+### 💼 Full Stack Developer Intern – Nirvaha Wellness LLP
+- Migrating landing site & dashboard into unified TypeScript React app  
+- Backend integration using Node.js, Express & MongoDB  
+- Improved performance and UI responsiveness  
+
+### 🤖 AI Intern – Cothon Solutions
+- Developed ML models including Airfare Prediction & Deepfake Detection  
+- Performed preprocessing, cross-validation & performance evaluation  
 
 ---
 
 ## 📊 GitHub Stats
 
-![Akshaya's GitHub stats](https://github-readme-stats.vercel.app/api?username=Akshaya-reddy18&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya-reddy18&layout=compact&theme=radical)
-
----
-
-## 🏆 Achievements
-
-- AI Intern @ Cothon Solutions  
-- Full Stack Developer Intern @ Nirvaha Wellness  
-- Built production-ready ML systems  
-- HackerRank Skill Badges: Python (Gold), C (Silver), Java (Silver)  
-- Active participant in hackathons & tech events  
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Akshaya-reddy18&show_icons=true&theme=tokyonight" />
+</p>
 
 ---
 
-## 📫 Connect With Me
+## 🎯 Goals (2025 – 2026)
 
-📧 Email: kondamwarakshaya1810@gmail.com  
-🔗 LinkedIn: www.linkedin.com/in/akshaya-kondamwar18  
-💻 GitHub: https://github.com/Akshaya-reddy18
+- 🚀 Build production-level AI systems  
+- 📈 Contribute to impactful tech projects  
+- 🧠 Strengthen ML system design & backend architecture  
+- 💡 Create intelligent solutions that solve real-world problems  
+
+---
+
+## ✨ Personal Note
+
+I believe technology should create meaningful impact — whether through predictive healthcare systems, intelligent pricing models, or scalable digital platforms.
