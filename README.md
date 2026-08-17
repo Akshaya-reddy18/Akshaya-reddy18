@@ -1,359 +1,144 @@
-<div align="center">
+<h1 align="center">Hi, I'm Akshaya Kondamwar 👋</h1>
 
-# Akshaya Reddy
-
-### AI/ML Engineer | Machine Learning | Generative AI | Full Stack Development
-
-<p>
-  <a href="https://www.linkedin.com/in/akshaya-kondamwar18/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Akshaya-reddy18">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="mailto:kondamwarakshaya1810@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&size=22&duration=3000&pause=1000&color=0A66C2&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer+%7C+Full+Stack+Developer;Building+scalable+AI-driven+systems;Exploring+Generative+AI%2C+RAG+%26+Applied+ML" alt="Typing SVG" />
 </p>
 
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/akshaya-kondamwar18/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/Akshaya-reddy18"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:kondamwarakshaya1810@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<p align="center">
+B.Tech CS (AI & ML) undergrad at Vignan Institute of Technology and Science.
+I turn ML concepts into practical applications — predictive models, computer
+vision, and RAG-based AI systems, plus the full-stack products around them.
+</p>
 
 ---
 
-## About Me
+### ⚡ Tech Stack
 
-I'm a B.Tech Computer Science student specializing in Artificial Intelligence
-and Machine Learning at Vignan Institute of Technology and Science.
-
-My work focuses on turning machine learning concepts into practical
-applications — from predictive ML models and computer vision systems to
-RAG-based AI applications and full-stack products.
-
-I have gained hands-on experience through AI/ML and full-stack internships,
-while also working on hackathon projects and collaborative engineering
-challenges.
-
-**Current focus:**
-
-`Machine Learning` `Generative AI` `RAG` `Computer Vision` `Python` `React`
-
----
-
-## What I Build
-
-```text
-Machine Learning
-      │
-      ├── Predictive Models
-      ├── Classification
-      ├── Regression
-      └── Feature Engineering
-             │
-             ▼
-Artificial Intelligence
-      │
-      ├── Computer Vision
-      ├── Generative AI
-      ├── RAG Systems
-      └── Intelligent Agents
-             │
-             ▼
-Application Layer
-      │
-      ├── React
-      ├── Streamlit
-      └── Full-Stack Applications
-```
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,react,nodejs,html,css,mongodb,mysql,git,github&theme=light" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-0A66C2?style=flat-square" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
+</p>
 
 ---
 
-## Featured Projects
+### 🚀 Featured Projects
 
-### ResearchPilot AI
+Click a project to expand full details.
 
-**RAG-Powered Research Assistant with an Intelligent Agent Pipeline**
+<details>
+<summary><b>📚 ResearchPilot AI</b> — RAG-powered research assistant with an agent pipeline</summary>
+<br>
 
-A document-grounded research assistant designed to help students and
-researchers analyze lengthy research papers and extract meaningful insights.
-
-**Pipeline**
-
-```text
-PDF Documents
-      ↓
-Text Extraction
-      ↓
-Smart Chunking
-      ↓
-Embeddings
-      ↓
-ChromaDB
-      ↓
-Semantic Retrieval
-      ↓
-Groq LLM
-      ↓
-Research Insights
-```
-
-**Key features**
-
-- User-uploaded PDF document processing
-- Semantic vector search
-- Context-aware document retrieval
-- Document-grounded responses
-- Reduced hallucination through retrieved context
-- Research-focused AI responses
+- Document-grounded assistant for analyzing research papers
+- Pipeline: PDF → text extraction → chunking → embeddings → ChromaDB → semantic retrieval → Groq LLM → grounded response
+- Reduces hallucination by keeping answers tied to retrieved context
 
 `Python` `RAG` `ChromaDB` `Groq` `Embeddings` `Vector Search` `LLMs`
+</details>
 
----
+<details>
+<summary><b>🩸 PulseConnect</b> — AI platform connecting hospitals, donors, and blood banks</summary>
+<br>
 
-### DeepFake Face Detection
+- Pinned public repo — bridges hospitals, donors, and blood banks
 
-A computer vision project focused on detecting manipulated facial media.
+`TypeScript`
+</details>
 
-- Image and video preprocessing
-- Facial feature analysis
-- Deep learning classification
-- Manipulated media detection
+<details>
+<summary><b>🧠 DeepFake Face Detection</b> — CNN-based manipulated media detector</summary>
+<br>
+
+- Image/video preprocessing, facial feature analysis
+- Deep learning classification for manipulated media detection
 
 `Python` `TensorFlow` `Keras` `CNN` `OpenCV`
+</details>
 
----
+<details>
+<summary><b>✈️ Airfare Price Prediction</b> — ML-based flight price prediction</summary>
+<br>
 
-### Airfare Price Prediction
-
-A machine learning system for predicting flight ticket prices using
-travel-related parameters.
-
-- Data preprocessing
-- Exploratory data analysis
-- Feature engineering
-- Regression modelling
-- Model evaluation
+- Data preprocessing, EDA, feature engineering, regression modeling, evaluation
 
 `Python` `Pandas` `Scikit-learn` `Machine Learning`
+</details>
 
----
+<details>
+<summary><b>🩺 Disease Prediction Model</b> — Symptom-based disease classifier</summary>
+<br>
 
-### Disease Prediction Model
-
-A machine learning application that predicts potential diseases from
-user-provided symptoms.
-
-```text
-Healthcare Data
-      ↓
-Data Preprocessing
-      ↓
-Feature Engineering
-      ↓
-Classification Model
-      ↓
-Model Evaluation
-      ↓
-Streamlit Interface
-```
+- Pipeline: healthcare data → preprocessing → feature engineering → classification → evaluation → Streamlit interface
 
 `Python` `Scikit-learn` `Pandas` `Streamlit`
+</details>
+
+<details>
+<summary><b>🚀 StartupConnect</b> — Public repo</summary>
+<br>
+
+No description provided on the repo.
+
+`TypeScript`
+</details>
 
 ---
 
-## Experience
+### 💼 Experience
 
-### Full Stack Developer Intern — Nirvaha
-
-**Oct 2025 – Mar 2026**
-
-Worked across frontend and backend development of web applications,
-contributing to responsive interfaces, application features and
-database-connected functionality.
-
-`React` `JavaScript` `Node.js` `Express.js` `MongoDB`
+| Role | Company | Duration |
+|---|---|---|
+| Full Stack Developer Intern | Nirvaha | Oct 2025 – Mar 2026 |
+| AI/ML Intern | Cothon Solutions | Mar 2025 – Oct 2025 |
+| AI Intern (TechSaksham) | Edunet Foundation | Jan 2025 – Feb 2025 |
 
 ---
 
-### AI/ML Intern — Cothon Solutions
+### 🎓 Education
 
-**Mar 2025 – Oct 2025**
-
-Worked on practical AI/ML projects involving computer vision and
-predictive modelling.
-
-Projects included:
-
-- DeepFake Face Detection
-- Airfare Price Prediction
-
-`Python` `Machine Learning` `Computer Vision` `Deep Learning`
+**Vignan Institute of Technology and Science** — B.Tech, Computer Science (AI & ML)
+2023 – 2027 · CGPA 9.42
 
 ---
 
-### AI Intern — Edunet Foundation
+### 🏆 Leadership & Activities
 
-**TechSaksham Program**
-
-**Jan 2025 – Feb 2025**
-
-Developed a machine learning-based disease prediction application,
-covering data preprocessing, exploratory analysis, feature engineering,
-model training, evaluation and an interactive Streamlit interface.
-
-`Python` `Scikit-learn` `Pandas` `Streamlit`
-
----
-
-## Technical Skills
-
-### Programming
-`Python` `Java` `C` `SQL` `JavaScript`
-
-### Machine Learning
-`Machine Learning` `Scikit-learn` `Feature Engineering`
-`Classification` `Regression` `Model Evaluation`
-
-### Deep Learning & AI
-`TensorFlow` `Keras` `CNN` `Computer Vision`
-`Generative AI` `RAG` `LLMs`
-
-### AI Engineering
-`ChromaDB` `Vector Search` `Embeddings`
-`Document Processing` `Semantic Retrieval`
-
-### Development
-`React` `HTML` `CSS` `JavaScript`
-`Node.js` `Express.js` `Streamlit`
-
-### Tools
-`Git` `GitHub` `VS Code`
-
----
-
-## Leadership & Innovation
-
-### Innovative Project Expo
-
-Participated in the Innovative Project Expo at Vignan Institute of
-Technology and Science and served as Team Lead.
-
-### Smart India Hackathon
-
-Participated in the Smart India Hackathon, working on technology-driven
-solutions to real-world problem statements.
-
-### Hackathon & Innovation Events
-
-Participated in hackathons and innovation-focused events involving AI,
-RAG and intelligent applications.
-
----
-
-## Certifications & Activities
-
-- Python Certification
-- SQL Certification
-- Java Certification
-- Programming in Java — NPTEL
-- Introduction to Programming in C — NPTEL
-- VibeathonX 2025 — Certificate of Participation
+- Team Lead — Innovative Project Expo, Vignan Institute of Technology and Science
+- Smart India Hackathon — Participant
 - Samartha 2025 — National Hackathon
+- VibeathonX 2025 — Certificate of Participation
+- Certifications: Python, SQL, Java, Programming in Java (NPTEL), Introduction to Programming in C (NPTEL)
 - PepsiCo India — Pep Sales Star Workshop
 
 ---
 
-## Education
+### 📊 GitHub Stats
 
-### Vignan Institute of Technology and Science
-
-**Bachelor of Technology — Computer Science**
-
-**Specialization:** Artificial Intelligence & Machine Learning
-
-`2023 – 2027`
-
-**CGPA: 9.42**
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Akshaya-reddy18&show_icons=true&hide_border=true&rank_icon=github&theme=default" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Akshaya-reddy18&layout=compact&hide_border=true&theme=default" width="48%" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Akshaya-reddy18&hide_border=true&theme=default" width="97%" />
+</p>
 
 ---
 
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,js,react,nodejs,html,css,mongodb,mysql,git,github&theme=light"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square&logoColor=white"/>
-
-</div>
-
----
-
-## Currently Exploring
-
-<div align="center">
-
-### Generative AI → RAG → Intelligent Agents → AI Applications
-
-Building deeper expertise in systems that connect LLMs with real-world
-data, retrieval pipelines and practical applications.
-
-</div>
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Akshaya-reddy18&show_icons=true&hide_border=true&rank_icon=github&theme=default" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya-reddy18&layout=compact&hide_border=true&theme=default" width="48%"/>
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com/?user=Akshaya-reddy18&hide_border=true&theme=default" width="70%"/>
-
-</div>
-
----
-
-## Connect
-
-<div align="center">
-
-If you're interested in AI/ML, Generative AI, RAG,
-Computer Vision or building practical intelligent systems,
-
-**Let's connect.**
-
-<br>
-
-<a href="https://www.linkedin.com/in/akshaya-kondamwar18/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Akshaya-reddy18">
-<img src="https://img.shields.io/badge/GitHub-Explore-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Akshaya-reddy18&style=flat-square&color=6C63FF"/>
-
-<br><br>
-
-<sub>Building practical AI systems from ideas to applications.</sub>
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Akshaya-reddy18&style=flat-square&color=0A66C2" alt="Profile views" />
+</p>
